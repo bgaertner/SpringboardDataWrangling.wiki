@@ -9,3 +9,5 @@ Welcome to the SpringboardDataWrangling wiki!
 [Linear Regression](https://github.com/bgaertner/SpringboardDataWrangling/wiki/Linear-Regression)
 
 [CHIS](https://github.com/bgaertner/SpringboardDataWrangling/wiki/CHIS)
+
+[Logistic Regression](https://github.com/bgaertner/SpringboardDataWrangling/wiki/Logistic-Regression)
