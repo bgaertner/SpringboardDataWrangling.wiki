@@ -158,6 +158,17 @@ predMar <- with(NH11,
 cbind(predMar, predict(hyp.ex, type = "response",
                        se.fit = TRUE, interval="confidence",
                        newdata = predMar))
+
+##                              r_maritl    age_p        fit      se.fit
+## 1                          5 Divorced 48.10983 0.06926155 0.006630955
+## 2                     7 Never married 48.10983 0.18082825 0.007649308
+## 3                           4 Widowed 48.10983 0.23521523 0.013295769
+## 4                         6 Separated 48.10983 0.12106080 0.015298167
+## 5     1 Married - spouse in household 48.10983 0.13400804 0.005009521
+## 6               8 Living with partner 48.10983 0.09011744 0.010666304
+## 7 2 Married - spouse not in household 48.10983 0.14374636 0.025782825
+## 8            9 Unknown marital status 48.10983 0.20999802 0.075631388
+##   residual.scale
 ```
 
 
