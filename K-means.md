@@ -79,6 +79,11 @@ fit.km <- kmeans(df, 3, nstart=25)
 # clustering?
 compare<-table(wine$Type, fit.km$cluster)
 ```
+     1  2  3
+  1  0  0 59
+  2  3 65  3
+  3 48  0  0
+
 Yes, this seems like a good clustering because there are very few cases that are off-diagonal (ie miscategorized).
 
 ```{r}
@@ -90,4 +95,4 @@ library(cluster)
 clusplot(df, fit.km$cluster)
 
 ```
-Yes. There are only two small points were there is overlap. The three clusters show god separation on both axes.
+Yes. There are only two small points were there is overlap. The three clusters show good separation on both axes.
