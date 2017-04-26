@@ -78,12 +78,13 @@ fit.km <- kmeans(df, 3, nstart=25)
 # compares to the actual wine types in wine$Type. Would you consider this a good
 # clustering?
 compare<-table(wine$Type, fit.km$cluster)
-```
-Table     1  2  3
-       1  0  0 59
-       2  3 65  3
-       3 48  0  0
+compare
 
+#compare     1  2  3
+#         1  0  0 59
+#         2  3 65  3
+#         3 48  0  0
+```
 Yes, this seems like a good clustering because there are very few cases that are off-diagonal (ie miscategorized).
 
 ```{r}
