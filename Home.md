@@ -11,3 +11,5 @@ Welcome to the SpringboardDataWrangling wiki!
 [CHIS](https://github.com/bgaertner/SpringboardDataWrangling/wiki/CHIS)
 
 [Logistic Regression](https://github.com/bgaertner/SpringboardDataWrangling/wiki/Logistic-Regression)
+
+[K Means Clustering](https://github.com/bgaertner/SpringboardDataWrangling/wiki/K-means)
