@@ -79,10 +79,10 @@ fit.km <- kmeans(df, 3, nstart=25)
 # clustering?
 compare<-table(wine$Type, fit.km$cluster)
 ```
-     1  2  3
-  1  0  0 59
-  2  3 65  3
-  3 48  0  0
+Table     1  2  3
+       1  0  0 59
+       2  3 65  3
+       3 48  0  0
 
 Yes, this seems like a good clustering because there are very few cases that are off-diagonal (ie miscategorized).
 
